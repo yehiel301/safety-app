@@ -179,7 +179,7 @@ const imgTag = (b, cls = 'ph') => b && isImage(b) ? `<img class="${cls}" src="${
 // Shared app state and navigation.
 const state = { site: null, sites: [] };
 const go = path => { location.hash = '#/' + path; };
-const setTitle = t => { $('#pageTitle').textContent = t; document.title = t + ' - בטיחות באתר'; };
+const setTitle = t => { $('#pageTitle').textContent = t; document.title = t === 'בטיחות באתר' ? t : t + ' - בטיחות באתר'; };
 
 
 // ===== js/forms.js =====

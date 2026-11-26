@@ -1,5 +1,5 @@
 // Offline support: the app files are cached; CDN libraries (OCR, PDF reader) are cached after the first use.
-const CACHE = 'safety-v2';
+const CACHE = 'safety-v3';
 const FILES = ['./', 'index.html', 'css/app.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'app.bundle.js'];
 
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
